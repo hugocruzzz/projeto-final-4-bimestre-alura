@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Símbolo Nexo">
+  <rect x="2" y="2" width="60" height="60" rx="19" fill="#6258e8"/>
+  <path d="M32 15v34M15 32h34" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="47" cy="16" r="5" fill="#a9f0cf"/>
+</svg>

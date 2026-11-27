@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 340" role="img" aria-labelledby="title desc">
+  <title id="title">Mesa de estudos organizada</title><desc id="desc">Ilustração de caderno aberto, cartões de revisão, uma caneta e pastas organizadas.</desc>
+  <rect x="32" y="26" width="476" height="288" rx="32" fill="#e7e4ff"/>
+  <circle cx="430" cy="83" r="42" fill="#d4cffd"/>
+  <circle cx="105" cy="248" r="28" fill="#d6f2e4"/>
+  <rect x="83" y="104" width="170" height="147" rx="14" fill="#fff" transform="rotate(-7 83 104)"/>
+  <rect x="99" y="121" width="137" height="6" rx="3" fill="#d8d5ee" transform="rotate(-7 99 121)"/>
+  <rect x="96" y="146" width="118" height="5" rx="2.5" fill="#e7e5f2" transform="rotate(-7 96 146)"/>
+  <rect x="94" y="166" width="128" height="5" rx="2.5" fill="#e7e5f2" transform="rotate(-7 94 166)"/>
+  <rect x="91" y="186" width="92" height="5" rx="2.5" fill="#e7e5f2" transform="rotate(-7 91 186)"/>
+  <rect x="237" y="119" width="168" height="135" rx="17" fill="#fff" stroke="#dcd8ff" stroke-width="3"/>
+  <rect x="256" y="140" width="52" height="52" rx="13" fill="#f0eeff"/>
+  <path d="M271 166h22M282 155v22" stroke="#6258e8" stroke-width="5" stroke-linecap="round"/>
+  <rect x="321" y="145" width="62" height="7" rx="3.5" fill="#b4aedf"/>
+  <rect x="321" y="163" width="47" height="6" rx="3" fill="#e1dff0"/>
+  <rect x="256" y="207" width="127" height="7" rx="3.5" fill="#e1dff0"/>
+  <rect x="256" y="224" width="93" height="7" rx="3.5" fill="#e1dff0"/>
+  <rect x="348" y="69" width="100" height="45" rx="12" fill="#d9f3e7" transform="rotate(7 348 69)"/>
+  <text x="398" y="97" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#26866a" transform="rotate(7 398 97)">REVISAR</text>
+  <path d="M147 272l88-28 9 21-88 28z" fill="#f1b77f"/>
+  <path d="M235 244l13-4-4 14z" fill="#a66b49"/>
+  <circle cx="427" cy="248" r="22" fill="#fff0e4"/>
+  <path d="M417 248l7 7 14-16" fill="none" stroke="#c77c35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
